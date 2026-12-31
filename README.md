@@ -1,137 +1,41 @@
-<div align="center">
+<img src="assets/night-shift.svg" width="100%" alt="Krrish Devani — Backend Engineer">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00ff9c,100:00ffff&height=220&section=header&text=Krrish%20Devani&fontSize=60&fontColor=00ffea&animation=fadeIn&fontAlignY=35&desc=Backend%20Engineer%20%7C%20Builder%20%7C%20AI-Powered%20Systems&descAlignY=55&descSize=18" width="100%"/>
+I'm **Krrish**, a third-year ICT student at **PDEU, Gandhinagar**. I build backend systems in Java and Spring Boot and compete on [Codeforces](https://codeforces.com/profile/Krrish_Devani).
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=00FFAA&background=0D111700&center=true&vCenter=true&width=750&lines=B.Tech+ICT+%40+PDEU+%7C+3rd+Year;Backend+Engineer+%E2%80%94+Spring+Boot+%2B+Cloud+Native;Also+Skilled+in+the+MERN+Stack;Competitive+Programmer+%7C+300%2B+Problems+Solved" alt="Typing SVG" />
-</a>
+I like chasing timing bugs. What if two players book the same court at once? What if a worker finishes a job but crashes before reporting it?
 
-</div>
+### What I'm building
 
----
+<a href="https://github.com/Krrish-Devani/Distributed-Job-Scheduler"><img src="assets/scheduler.svg" width="100%" alt="Distributed Job Scheduler · In progress · Java, Spring Boot and RabbitMQ. The scheduler queues jobs for workers."></a>
 
-### `whoami`
+I built the **[scheduler API](https://github.com/Krrish-Devani/Distributed-Job-Scheduler)** to create, pause, and resume jobs across time zones. Now I'm exploring how to recover from a worker crash without running the same job twice.
 
-```json
-{
-  "name": "Krrish Devani",
-  "role": "Backend Engineer & Systems Builder",
-  "education": "B.Tech in Information and Communication Technology (ICT)",
-  "university": "Pandit Deendayal Energy University (PDEU), Gandhinagar, India",
-  "year": "3rd Year — Expected Graduation 2028",
-  "philosophy": "Ship real products. Use AI as a force multiplier, not a crutch."
-}
-```
+<p align="center">
+  <a href="https://github.com/Krrish-Devani/QuickCourt"><img src="assets/quickcourt.svg" width="49%" alt="QuickCourt — check live court availability and book a time slot"></a>
+  <a href="https://github.com/Krrish-Devani/NexChat"><img src="assets/nexchat.svg" width="49%" alt="NexChat — send messages and photos in real time"></a>
+</p>
 
-<br/>
+<h3 align="center">Tools I use</h3>
 
-## 🛠️ Tech Arsenal
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,spring,kafka,redis,postgres,cpp,py,git&amp;theme=dark" height="36" alt="Java, Spring Boot, Kafka, Redis, PostgreSQL, C++, Python, Git">
+</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs,js,docker,kubernetes,aws,githubactions&amp;theme=dark" height="36" alt="MongoDB, Express, React, Node.js, JavaScript, Docker, Kubernetes, AWS, GitHub Actions">
+</p>
 
-<div align="center">
+<h3 align="center">Competitive programming &amp; socials</h3>
 
-**Languages, Backend & Data**
-
-<img src="https://skillicons.dev/icons?i=java,spring,kafka,redis,postgres,cpp,py,git&theme=dark" />
-
-**MERN / Full-Stack**
-
-<img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs,js&theme=dark" />
-
-**Cloud & DevOps**
-
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,githubactions&theme=dark" />
-
-</div>
-
-<br/>
-
-## 🧠 Knowledge Graph
-
-<div align="center">
-
-```mermaid
-%%{init: {'theme': 'dark'}}%%
-graph TD
-    ROOT(("Krrish Devani"))
-
-    ROOT --> BE(Backend Engineering):::backend
-    ROOT --> CD(Cloud & DevOps):::cloud
-    ROOT --> FS(Full-Stack MERN):::mern
-    ROOT --> CP(Competitive Programming):::cp
-    ROOT --> ML(Machine Learning):::ml
-
-    BE --- BE1("Spring Boot • Kafka • Redis • PostgreSQL"):::backend
-    CD --- CD1("Kubernetes • Docker • MinIO"):::cloud
-    FS --- FS1("MongoDB • Express • React • Node.js"):::mern
-    CP --- CP1("LeetCode • Codeforces • CodeChef"):::cp
-    ML --- ML1("Supervised • Unsupervised • Gen AI"):::ml
-
-    classDef backend fill:#062b22,stroke:#00ffaa,color:#00ffaa,stroke-width:2px
-    classDef cloud fill:#001f3f,stroke:#00e5ff,color:#00e5ff,stroke-width:2px
-    classDef mern fill:#1a0033,stroke:#c77dff,color:#c77dff,stroke-width:2px
-    classDef cp fill:#331a00,stroke:#ffb703,color:#ffb703,stroke-width:2px
-    classDef ml fill:#2b0000,stroke:#ff4d6d,color:#ff4d6d,stroke-width:2px
-```
-
-</div>
-
-<br/>
-
-## 🏆 Competitive Programming Profiles
-
-<div align="center">
-
-<a href="https://leetcode.com/u/Krrish_Devani/"><img src="https://cdn.simpleicons.org/leetcode/FFA116" height="60" alt="LeetCode"/></a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://codeforces.com/profile/Krrish_Devani"><img src="https://cdn.simpleicons.org/codeforces/1F8ACB" height="60" alt="Codeforces"/></a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://www.codechef.com/users/krrish_devani"><img src="https://cdn.simpleicons.org/codechef/5B4638" height="60" alt="CodeChef"/></a>
-
-</div>
-
-<br/>
-
-## 📈 GitHub Analytics
-
-<div align="center">
-
-<img height="165" src="https://raw.githubusercontent.com/Krrish-Devani/Krrish-Devani/main/profile/stats.svg"/>
-<img height="165" src="https://raw.githubusercontent.com/Krrish-Devani/Krrish-Devani/main/profile/top-langs.svg"/>
-
-<img src="https://streak-stats.demolab.com?user=Krrish-Devani&hide_border=true&background=0D1117&stroke=00FFAA&ring=00FFAA&fire=00FFAA&currStreakLabel=00FFAA&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E" width="70%"/>
-
-</div>
-
-<br/>
-
-### 🐍 Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Krrish-Devani/Krrish-Devani/output/github-contribution-grid-snake-dark.svg" width="100%"/>
-
-</div>
-
-<br/>
-
-## 🌐 Connect With Me
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/krrish-devani-121076323/"><img src="https://upload.wikimedia.org/wikipedia/commons/8/81/LinkedIn_icon.svg" height="60" alt="LinkedIn"/></a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://x.com/DevaniKrrish"><img src="https://cdn.simpleicons.org/x/FFFFFF" height="60" alt="X"/></a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://www.instagram.com/devani.krrish/"><img src="https://cdn.simpleicons.org/instagram/E4405F" height="60" alt="Instagram"/></a>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ffff,50:00ff9c,100:0d1117&height=120&section=footer" width="100%"/>
-
-**"Ship real products. Use AI as a force multiplier, not a crutch."**
-
-</div>
+<p align="center">
+  <a href="https://leetcode.com/u/Krrish_Devani/"><img src="https://cdn.simpleicons.org/leetcode/FFA116" height="28" alt="LeetCode"></a>
+  &nbsp;&nbsp;
+  <a href="https://codeforces.com/profile/Krrish_Devani"><img src="https://cdn.simpleicons.org/codeforces/1F8ACB" height="28" alt="Codeforces"></a>
+  &nbsp;&nbsp;
+  <a href="https://www.codechef.com/users/krrish_devani"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/codechef/E0C3A3"><img src="https://cdn.simpleicons.org/codechef/5B4638" height="28" alt="CodeChef"></picture></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/krrish-devani-121076323/"><img src="https://upload.wikimedia.org/wikipedia/commons/8/81/LinkedIn_icon.svg" height="28" alt="LinkedIn"></a>
+  &nbsp;&nbsp;
+  <a href="https://x.com/DevaniKrrish"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/x/FFFFFF"><img src="https://cdn.simpleicons.org/x/181717" height="28" alt="X"></picture></a>
+  &nbsp;&nbsp;
+  <a href="https://www.instagram.com/devani.krrish/"><img src="https://cdn.simpleicons.org/instagram/E4405F" height="28" alt="Instagram"></a>
+</p>
