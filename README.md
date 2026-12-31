@@ -1,14 +1,14 @@
-<img src="assets/night-shift.svg" width="100%" alt="Krrish Devani — Backend Engineer">
+<img src="assets/night-shift.gif" width="100%" alt="Krrish Devani — a pixel-art workspace overlooking the city at dusk">
 
-I'm **Krrish**, a third-year ICT student at **PDEU, Gandhinagar**. I build backend systems in Java and Spring Boot and compete on [Codeforces](https://codeforces.com/profile/Krrish_Devani).
+<p align="center"><strong>Backend Engineer</strong> &nbsp;·&nbsp; Real-time applications &amp; distributed systems</p>
 
-I like chasing timing bugs. What if two players book the same court at once? What if a worker finishes a job but crashes before reporting it?
+I built live booking updates for [QuickCourt](https://github.com/Krrish-Devani/QuickCourt) so players can see which courts are still available without refreshing the page. In [NexChat](https://github.com/Krrish-Devani/NexChat), I paired real-time message delivery with saved chat history so people can pick up where they left off.
 
 ### What I'm building
 
 <a href="https://github.com/Krrish-Devani/Distributed-Job-Scheduler"><img src="assets/scheduler.svg" width="100%" alt="Distributed Job Scheduler · In progress · Java, Spring Boot and RabbitMQ. The scheduler queues jobs for workers."></a>
 
-I built the **[scheduler API](https://github.com/Krrish-Devani/Distributed-Job-Scheduler)** to create, pause, and resume jobs across time zones. Now I'm exploring how to recover from a worker crash without running the same job twice.
+My current project is a **[distributed job scheduler](https://github.com/Krrish-Devani/Distributed-Job-Scheduler)**. Its API supports recurring schedules across time zones, and you can pause and resume jobs without recreating them.
 
 <p align="center">
   <a href="https://github.com/Krrish-Devani/QuickCourt"><img src="assets/quickcourt.svg" width="49%" alt="QuickCourt — check live court availability and book a time slot"></a>
@@ -24,7 +24,7 @@ I built the **[scheduler API](https://github.com/Krrish-Devani/Distributed-Job-S
   <img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs,js,docker,kubernetes,aws,githubactions&amp;theme=dark" height="36" alt="MongoDB, Express, React, Node.js, JavaScript, Docker, Kubernetes, AWS, GitHub Actions">
 </p>
 
-<h3 align="center">Competitive programming &amp; socials</h3>
+<h3 align="center">Coding practice &amp; socials</h3>
 
 <p align="center">
   <a href="https://leetcode.com/u/Krrish_Devani/"><img src="https://cdn.simpleicons.org/leetcode/FFA116" height="28" alt="LeetCode"></a>
