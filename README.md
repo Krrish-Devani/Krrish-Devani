@@ -1,19 +1,18 @@
 <img src="assets/night-shift.gif" width="100%" alt="Krrish Devani — a pixel-art workspace overlooking the city at dusk">
 
-<p align="center"><strong>Backend Engineer</strong> &nbsp;·&nbsp; Real-time applications &amp; distributed systems</p>
-
-I built live booking updates for [QuickCourt](https://github.com/Krrish-Devani/QuickCourt) so players can see which courts are still available without refreshing the page. In [NexChat](https://github.com/Krrish-Devani/NexChat), I paired real-time message delivery with saved chat history so people can pick up where they left off.
-
-### What I'm building
-
-<a href="https://github.com/Krrish-Devani/Distributed-Job-Scheduler"><img src="assets/scheduler.svg" width="100%" alt="Distributed Job Scheduler · In progress · Java, Spring Boot and RabbitMQ. The scheduler queues jobs for workers."></a>
-
-My current project is a **[distributed job scheduler](https://github.com/Krrish-Devani/Distributed-Job-Scheduler)**. Its API supports recurring schedules across time zones, and you can pause and resume jobs without recreating them.
+<h2 align="center">Hey, I’m Krrish 👋</h2>
 
 <p align="center">
-  <a href="https://github.com/Krrish-Devani/QuickCourt"><img src="assets/quickcourt.svg" width="49%" alt="QuickCourt — check live court availability and book a time slot"></a>
-  <a href="https://github.com/Krrish-Devani/NexChat"><img src="assets/nexchat.svg" width="49%" alt="NexChat — send messages and photos in real time"></a>
+  <strong>Backend Engineer</strong> &nbsp;·&nbsp; B.Tech in ICT at PDEU, Gandhinagar &nbsp;·&nbsp; Class of 2028
 </p>
+
+I’m most at home on the backend, working with **Java and Spring Boot**. I also enjoy following a feature all the way from the database to the React interface.
+
+I’m exploring **distributed systems** and **cloud infrastructure**, especially how services communicate and share work across machines.
+
+I practice data structures and algorithms on LeetCode, Codeforces, and CodeChef.
+
+<p align="center"><em>“Ship real products. Use AI as a force multiplier, not a crutch.”</em></p>
 
 <h3 align="center">Tools I use</h3>
 
@@ -24,7 +23,7 @@ My current project is a **[distributed job scheduler](https://github.com/Krrish-
   <img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs,js,docker,kubernetes,aws,githubactions&amp;theme=dark" height="36" alt="MongoDB, Express, React, Node.js, JavaScript, Docker, Kubernetes, AWS, GitHub Actions">
 </p>
 
-<h3 align="center">Coding practice &amp; socials</h3>
+<h3 align="center">Find me online</h3>
 
 <p align="center">
   <a href="https://leetcode.com/u/Krrish_Devani/"><img src="https://cdn.simpleicons.org/leetcode/FFA116" height="28" alt="LeetCode"></a>
